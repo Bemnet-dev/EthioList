@@ -30,7 +30,7 @@ export default function AdminSidebar({ mobileOpen = false, onClose }: AdminSideb
       {/* Mobile close button */}
       <div className="flex items-center justify-between mb-4 mt-2 px-2">
         <Link href="/" className="hover:opacity-80 transition-opacity">
-          <h1 className="text-lg font-black text-emerald-900 tracking-tighter uppercase">Hulu Properties</h1>
+          <h1 className="text-lg font-black text-[#073b2d] tracking-tighter uppercase">Ethio List</h1>
           <p className="text-zinc-500 mt-0.5 text-xs uppercase tracking-widest font-semibold">Admin Console</p>
         </Link>
         {onClose && (
@@ -49,7 +49,7 @@ export default function AdminSidebar({ mobileOpen = false, onClose }: AdminSideb
               key={link.href}
               href={link.href}
               onClick={onClose}
-              className={`flex items-center gap-3 px-4 py-3 rounded-lg transition-all duration-200 ${isActive ? "bg-emerald-900/10 text-emerald-900 font-semibold" : "text-zinc-600 hover:bg-zinc-200 hover:text-zinc-900"}`}
+              className={`flex items-center gap-3 px-4 py-3 rounded-lg transition-all duration-200 ${isActive ? "bg-[#f4c430]/25 text-[#073b2d] font-semibold" : "text-zinc-600 hover:bg-[#fff8e7] hover:text-[#073b2d]"}`}
             >
               <Icon size={20} />
               <span className="text-sm">{link.label}</span>
@@ -64,7 +64,7 @@ export default function AdminSidebar({ mobileOpen = false, onClose }: AdminSideb
             await signOut();
             router.push('/');
           }}
-          className="w-full bg-emerald-900 text-white flex items-center justify-center gap-2 py-3 px-4 rounded-xl text-sm font-medium hover:bg-emerald-800 transition-colors shadow-sm"
+          className="w-full bg-[#073b2d] text-white flex items-center justify-center gap-2 py-3 px-4 rounded-xl text-sm font-medium hover:bg-[#0b6b4f] transition-colors shadow-sm"
         >
           <LogOut size={18} /> Sign Out
         </button>
@@ -84,7 +84,7 @@ export default function AdminSidebar({ mobileOpen = false, onClose }: AdminSideb
   return (
     <>
       {/* Desktop Sidebar */}
-      <aside className="h-screen w-64 border-r border-zinc-200 bg-zinc-50 flex-shrink-0 hidden md:flex flex-col">
+      <aside className="h-screen w-64 border-r border-[#e7dcb8] bg-[#fff8e7] flex-shrink-0 hidden md:flex flex-col">
         {sidebarContent}
       </aside>
 
@@ -94,7 +94,7 @@ export default function AdminSidebar({ mobileOpen = false, onClose }: AdminSideb
           {/* Backdrop */}
           <div className="absolute inset-0 bg-zinc-950/50 backdrop-blur-sm" onClick={onClose} />
           {/* Drawer */}
-          <aside className="relative z-10 w-72 max-w-[85vw] h-full bg-zinc-50 border-r border-zinc-200 shadow-2xl flex flex-col">
+          <aside className="relative z-10 w-72 max-w-[85vw] h-full bg-[#fff8e7] border-r border-[#e7dcb8] shadow-2xl flex flex-col">
             {sidebarContent}
           </aside>
         </div>

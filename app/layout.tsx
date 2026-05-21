@@ -15,12 +15,12 @@ const playfair = Playfair_Display({
 });
 
 export const metadata: Metadata = {
-  title: 'Hulu Properties | Rent or Sell Houses, Land, Cars & Real Estate',
-  description: 'The premier destination for renting or selling houses, land parcels, luxury cars, and premium real estate properties. Find off-market assets and verify your next investment.',
-  keywords: 'rent, selling, house, land, car, real estate, properties, luxury, investment, hulu properties, buy',
+  title: 'Ethio List | Houses, Land, Cars & Real Estate in Ethiopia',
+  description: 'A curated Ethiopian marketplace for houses, land parcels, vehicles, and real estate opportunities. Find verified assets and move from discovery to inspection faster.',
+  keywords: 'Ethiopia, listings, house, land, car, real estate, properties, investment, Ethio List, buy, sell, rent',
   openGraph: {
-    title: 'Hulu Properties | Rent or Sell Houses, Land, Cars & Real Estate',
-    description: 'The premier destination for renting or selling houses, land parcels, luxury cars, and premium real estate properties.',
+    title: 'Ethio List | Houses, Land, Cars & Real Estate in Ethiopia',
+    description: 'A curated Ethiopian marketplace for houses, land parcels, vehicles, and real estate opportunities.',
     type: 'website',
   },
 };

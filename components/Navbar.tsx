@@ -14,46 +14,46 @@ export default function Navbar() {
   const [profileOpen, setProfileOpen] = useState(false);
 
   return (
-    <header className="fixed top-0 w-full z-50 bg-white/90 backdrop-blur-xl border-b border-zinc-200/50 shadow-sm">
+    <header className="fixed top-0 w-full z-50 bg-[#fffaf0]/92 backdrop-blur-xl border-b border-[#e7dcb8] shadow-sm">
       <div className="flex justify-between items-center w-full px-6 md:px-12 h-20 max-w-screen-2xl mx-auto">
         {/* Logo */}
         <Link
           href="/"
-          className="text-xl font-black tracking-tighter text-emerald-900 uppercase hover:text-emerald-700 transition-all duration-300 hover:scale-105"
+          className="text-xl font-black tracking-tighter text-[#073b2d] uppercase hover:text-[#b22234] transition-all duration-300 hover:scale-105"
           onClick={() => setMobileOpen(false)}
         >
-          Hulu Properties
+          Ethio List
         </Link>
 
         {/* Desktop Centered Links */}
         <nav className="hidden md:flex items-center gap-8 absolute left-1/2 -translate-x-1/2">
           <Link
             href="/listings"
-            className="relative text-zinc-600 hover:text-emerald-900 font-bold uppercase tracking-widest text-xs transition-colors group"
+            className="relative text-zinc-600 hover:text-[#073b2d] font-bold uppercase tracking-widest text-xs transition-colors group"
           >
             Lands
-            <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-emerald-900 transition-all duration-300 group-hover:w-full"></span>
+            <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-[#f4c430] transition-all duration-300 group-hover:w-full"></span>
           </Link>
           <Link
             href="/listings"
-            className="relative text-zinc-600 hover:text-emerald-900 font-bold uppercase tracking-widest text-xs transition-colors group"
+            className="relative text-zinc-600 hover:text-[#073b2d] font-bold uppercase tracking-widest text-xs transition-colors group"
           >
             Houses
-            <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-emerald-900 transition-all duration-300 group-hover:w-full"></span>
+            <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-[#f4c430] transition-all duration-300 group-hover:w-full"></span>
           </Link>
           <Link
             href="/listings"
-            className="relative text-zinc-600 hover:text-emerald-900 font-bold uppercase tracking-widest text-xs transition-colors group"
+            className="relative text-zinc-600 hover:text-[#073b2d] font-bold uppercase tracking-widest text-xs transition-colors group"
           >
             Cars
-            <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-emerald-900 transition-all duration-300 group-hover:w-full"></span>
+            <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-[#f4c430] transition-all duration-300 group-hover:w-full"></span>
           </Link>
           <Link
             href="/contact"
-            className="relative text-zinc-600 hover:text-emerald-900 font-bold uppercase tracking-widest text-xs transition-colors group"
+            className="relative text-zinc-600 hover:text-[#073b2d] font-bold uppercase tracking-widest text-xs transition-colors group"
           >
             Contact
-            <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-emerald-900 transition-all duration-300 group-hover:w-full"></span>
+            <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-[#f4c430] transition-all duration-300 group-hover:w-full"></span>
           </Link>
         </nav>
 
@@ -64,7 +64,7 @@ export default function Navbar() {
               {isAdmin && (
                 <Link
                   href="/admin/listings/new"
-                  className="text-emerald-900 font-bold uppercase tracking-widest text-[10px] hover:text-emerald-700 transition-all duration-300 hover:scale-105 bg-emerald-50 px-4 py-2 rounded-full border border-emerald-100"
+                  className="text-[#073b2d] font-bold uppercase tracking-widest text-[10px] hover:text-[#b22234] transition-all duration-300 hover:scale-105 bg-[#fff8e7] px-4 py-2 rounded-full border border-[#f4c430]/40"
                 >
                   List Asset
                 </Link>
@@ -76,7 +76,7 @@ export default function Navbar() {
                   onBlur={() => setTimeout(() => setProfileOpen(false), 200)}
                   className="flex items-center gap-3 p-1 pr-3 rounded-full hover:bg-zinc-50 border border-transparent hover:border-zinc-200 transition-all duration-300 group"
                 >
-                  <div className="w-10 h-10 rounded-full bg-emerald-900 flex items-center justify-center text-white shadow-sm group-hover:shadow-md transition-all">
+                    <div className="w-10 h-10 rounded-full bg-[#073b2d] flex items-center justify-center text-white shadow-sm group-hover:shadow-md transition-all">
                     <UserIcon size={20} />
                   </div>
                   <div className="flex flex-col items-start">
@@ -106,18 +106,18 @@ export default function Navbar() {
                       <div className="px-2">
                         <Link
                           href="/favorites"
-                          className="flex items-center gap-3 px-4 py-3 rounded-2xl text-zinc-600 hover:text-emerald-900 hover:bg-emerald-50/50 transition-all group"
+                          className="flex items-center gap-3 px-4 py-3 rounded-2xl text-zinc-600 hover:text-[#073b2d] hover:bg-[#fff8e7] transition-all group"
                         >
-                          <Bookmark size={18} className="text-zinc-400 group-hover:text-emerald-700 transition-colors" />
+                          <Bookmark size={18} className="text-zinc-400 group-hover:text-[#073b2d] transition-colors" />
                           <span className="text-sm font-bold uppercase tracking-wider">Saved Assets</span>
                         </Link>
 
                         {isAdmin && (
                           <Link
                             href="/admin"
-                            className="flex items-center gap-3 px-4 py-3 rounded-2xl text-zinc-600 hover:text-emerald-900 hover:bg-emerald-50/50 transition-all group"
+                            className="flex items-center gap-3 px-4 py-3 rounded-2xl text-zinc-600 hover:text-[#073b2d] hover:bg-[#fff8e7] transition-all group"
                           >
-                            <LayoutDashboard size={18} className="text-zinc-400 group-hover:text-emerald-700 transition-colors" />
+                            <LayoutDashboard size={18} className="text-zinc-400 group-hover:text-[#073b2d] transition-colors" />
                             <span className="text-sm font-bold uppercase tracking-wider">Admin Dashboard</span>
                           </Link>
                         )}
@@ -138,7 +138,7 @@ export default function Navbar() {
           ) : (
             <Link
               href="/login"
-              className="bg-emerald-900 text-white px-8 py-3 rounded-full font-bold hover:bg-emerald-800 transition-all duration-300 shadow-sm hover:shadow-lg text-xs uppercase tracking-widest hover:scale-105 active:scale-95"
+              className="bg-[#073b2d] text-white px-8 py-3 rounded-full font-bold hover:bg-[#0b6b4f] transition-all duration-300 shadow-sm hover:shadow-lg text-xs uppercase tracking-widest hover:scale-105 active:scale-95"
             >
               Login
             </Link>
@@ -148,7 +148,7 @@ export default function Navbar() {
         {/* Mobile Hamburger */}
         <motion.button
           whileTap={{ scale: 0.9 }}
-          className="md:hidden p-2 text-zinc-700 hover:text-emerald-900 transition-colors"
+          className="md:hidden p-2 text-zinc-700 hover:text-[#073b2d] transition-colors"
           onClick={() => setMobileOpen(!mobileOpen)}
           aria-label="Toggle menu"
         >
@@ -186,13 +186,13 @@ export default function Navbar() {
             animate={{ opacity: 1, height: 'auto' }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.3 }}
-            className="md:hidden bg-white border-t border-zinc-100 shadow-lg overflow-hidden"
+            className="md:hidden bg-[#fffaf0] border-t border-[#e7dcb8] shadow-lg overflow-hidden"
           >
             <div className="px-6 py-6 flex flex-col gap-4">
               <div className="flex flex-col border-b border-zinc-100">
                 <button
                   onClick={() => setAssetsDropdownOpen(!assetsDropdownOpen)}
-                  className="flex items-center justify-between text-zinc-700 font-semibold text-lg hover:text-emerald-900 transition-colors py-2"
+                  className="flex items-center justify-between text-zinc-700 font-semibold text-lg hover:text-[#073b2d] transition-colors py-2"
                 >
                   Assets
                   <motion.div
@@ -214,21 +214,21 @@ export default function Navbar() {
                       <Link
                         href="/listings"
                         onClick={() => setMobileOpen(false)}
-                        className="text-zinc-600 font-medium text-base hover:text-emerald-900 py-1.5 hover:translate-x-2 transition-all duration-300"
+                        className="text-zinc-600 font-medium text-base hover:text-[#073b2d] py-1.5 hover:translate-x-2 transition-all duration-300"
                       >
                         Lands
                       </Link>
                       <Link
                         href="/listings"
                         onClick={() => setMobileOpen(false)}
-                        className="text-zinc-600 font-medium text-base hover:text-emerald-900 py-1.5 hover:translate-x-2 transition-all duration-300"
+                        className="text-zinc-600 font-medium text-base hover:text-[#073b2d] py-1.5 hover:translate-x-2 transition-all duration-300"
                       >
                         Houses
                       </Link>
                       <Link
                         href="/listings"
                         onClick={() => setMobileOpen(false)}
-                        className="text-zinc-600 font-medium text-base hover:text-emerald-900 py-1.5 hover:translate-x-2 transition-all duration-300"
+                        className="text-zinc-600 font-medium text-base hover:text-[#073b2d] py-1.5 hover:translate-x-2 transition-all duration-300"
                       >
                         Cars
                       </Link>
@@ -239,7 +239,7 @@ export default function Navbar() {
               <Link
                 href="/contact"
                 onClick={() => setMobileOpen(false)}
-                className="text-zinc-700 font-semibold text-lg hover:text-emerald-900 transition-all duration-300 py-2 border-b border-zinc-100 hover:translate-x-2"
+                className="text-zinc-700 font-semibold text-lg hover:text-[#073b2d] transition-all duration-300 py-2 border-b border-zinc-100 hover:translate-x-2"
               >
                 Contact
               </Link>
@@ -249,15 +249,15 @@ export default function Navbar() {
                   <Link
                     href="/favorites"
                     onClick={() => setMobileOpen(false)}
-                    className="flex items-center gap-3 text-zinc-700 font-semibold text-lg hover:text-emerald-900 transition-all duration-300 py-2 border-b border-zinc-100 hover:translate-x-2"
+                    className="flex items-center gap-3 text-zinc-700 font-semibold text-lg hover:text-[#073b2d] transition-all duration-300 py-2 border-b border-zinc-100 hover:translate-x-2"
                   >
-                    <Bookmark size={20} className="text-emerald-700 fill-emerald-100" /> Saved
+                    <Bookmark size={20} className="text-[#073b2d] fill-[#f4c430]/30" /> Saved
                   </Link>
                   {isAdmin && (
                     <Link
                       href="/admin"
                       onClick={() => setMobileOpen(false)}
-                      className="text-zinc-700 font-semibold text-lg hover:text-emerald-900 transition-all duration-300 py-2 border-b border-zinc-100 hover:translate-x-2"
+                      className="text-zinc-700 font-semibold text-lg hover:text-[#073b2d] transition-all duration-300 py-2 border-b border-zinc-100 hover:translate-x-2"
                     >
                       Admin Dashboard
                     </Link>
@@ -266,7 +266,7 @@ export default function Navbar() {
                     <Link
                       href="/admin/listings/new"
                       onClick={() => setMobileOpen(false)}
-                      className="text-zinc-700 font-semibold text-lg hover:text-emerald-900 transition-all duration-300 py-2 border-b border-zinc-100 hover:translate-x-2"
+                      className="text-zinc-700 font-semibold text-lg hover:text-[#073b2d] transition-all duration-300 py-2 border-b border-zinc-100 hover:translate-x-2"
                     >
                       + List Asset
                     </Link>
@@ -282,7 +282,7 @@ export default function Navbar() {
                 <Link
                   href="/login"
                   onClick={() => setMobileOpen(false)}
-                  className="bg-emerald-900 text-white text-center font-bold py-4 rounded-2xl text-lg hover:bg-emerald-800 transition-all duration-300 hover:shadow-lg active:scale-95"
+                  className="bg-[#073b2d] text-white text-center font-bold py-4 rounded-2xl text-lg hover:bg-[#0b6b4f] transition-all duration-300 hover:shadow-lg active:scale-95"
                 >
                   Login
                 </Link>
